@@ -71,19 +71,13 @@ Why 3 s frames? They give ten times more examples than whole clips, and they are
 Three clips per genre were exported as `.wav` / `.mat` and inspected in MATLAB Signal Analyzer: full 30 s clip and its first 3 s frame.
 
 ### Waveforms
-
-| Rock | Metal |
-|---|---|
-| <img width="1230" height="581" alt="image" src="https://github.com/user-attachments/assets/bafdb3df-9fd8-4747-80ad-836fc7d7fd9c" /> |
-
-
 **Rock** is dynamic: individual drum hits show as sharp peaks with quieter gaps between them. **Metal** is a dense block that stays close to full scale almost all the time, a sign of heavy compression.
 
 ### Spectrograms
 
 | Rock | Metal |
 |---|---|
-| ![Spectrograms of rock.00003, rock.00014 and rock.00081](images/rock_spectrograms.jpg) | ![Spectrograms of metal.00031, metal.00035 and metal.00094](images/metal_spectrograms.jpg) |
+| <img width="402" height="376" alt="image" src="https://github.com/user-attachments/assets/7409b0e3-3a7f-40aa-98eb-af8ed163ce5f" /> | <img width="400" height="381" alt="image" src="https://github.com/user-attachments/assets/5e6ac69f-6e8e-4da4-b429-396be17ddeea" /> |
 
 A spectrogram is the magnitude of the STFT in dB: time on the horizontal axis, frequency on the vertical axis (normalised, 1.0 = 11,025 Hz), colour = energy.
 
