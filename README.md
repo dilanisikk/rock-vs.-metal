@@ -73,8 +73,8 @@ Three clips per genre were exported as `.wav` / `.mat` and inspected in MATLAB S
 ### Waveforms
 
 | Rock | Metal |
-|---|---|
-| ![Waveforms of rock.00003, rock.00014 and rock.00081: full clip and first 3 s frame](images/rock_waveforms.jpg) | ![Waveforms of metal.00031, metal.00035 and metal.00094: full clip and first 3 s frame](images/metal_waveforms.jpg) |
+| <img width="1230" height="581" alt="image" src="https://github.com/user-attachments/assets/bafdb3df-9fd8-4747-80ad-836fc7d7fd9c" /> |
+
 
 **Rock** is dynamic: individual drum hits show as sharp peaks with quieter gaps between them. **Metal** is a dense block that stays close to full scale almost all the time, a sign of heavy compression.
 
