@@ -73,6 +73,7 @@ Three clips per genre were exported as `.wav` / `.mat` and inspected in MATLAB S
 ### Waveforms
 
 | Rock | Metal |
+|---|---|
 | <img width="1230" height="581" alt="image" src="https://github.com/user-attachments/assets/bafdb3df-9fd8-4747-80ad-836fc7d7fd9c" /> |
 
 
