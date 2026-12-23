@@ -1,6 +1,7 @@
 # rock-vs.-metal
 
-![Rock vs Metal: vintage gig posters and ticket stubs for Pearl Jam, Alice in Chains, Metallica, Dream Theater and Pantera](images/cover.jpg)
+<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/b4df88e2-56ed-4c22-aa4c-9293709b52ca" />
+
 
 Music genre classification is a core task in Music Information Retrieval (MIR). By distinguishing two genres from the GTZAN collection, this project exercises the full DSP pipeline taught in EEE 4531: loading and inspecting audio, extracting time-frequency features, and comparing the discriminative power of different feature sets and classifiers.
 
