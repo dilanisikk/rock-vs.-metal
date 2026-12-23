@@ -113,9 +113,11 @@ Two independent feature sets are computed for every 3 s frame.
 
 **The genres overlap, but their centres shift.**
 
-![Feature Set A: box plots of the 13 MFCCs for rock vs metal frames](images/setA_mfcc_boxplots.png)
+<img width="1013" height="362" alt="image" src="https://github.com/user-attachments/assets/950cdb8a-e390-41c6-beb9-2605197a420e" />
 
-![Feature Set B: histograms of six spectral and energy features for rock vs metal frames](images/setB_spectral_histograms.jpg)
+
+<img width="678" height="362" alt="image" src="https://github.com/user-attachments/assets/70159a99-dcd5-4f3b-8851-cd3133ca44da" />
+
 
 Effect size d = difference of the means divided by the pooled standard deviation; |d| > 1 is a large shift.
 
@@ -151,11 +153,12 @@ Metal is also brighter: higher spectral centroid (≈ 2,606 Hz vs 2,246 Hz) and 
 
 Test set: 40 clips / 400 frames. Precision, recall and F1 are macro averaged. Results are identical across runs (`random_state = 42`). With majority voting, **38 of 40 test songs** are classified correctly.
 
-![Test-set accuracy and macro F1 for the four classifier and feature-set combinations](images/accuracy_f1_chart.png)
+<img width="1350" height="675" alt="accuracy_f1_chart" src="https://github.com/user-attachments/assets/e84d2a5e-241d-40f4-a39b-883f170eabfd" />
 
 ### Confusion matrices
 
-![Confusion matrices of the four combinations on the 400 test frames](images/confusion_matrices.png)
+<img width="771" height="693" alt="image" src="https://github.com/user-attachments/assets/d1285e34-2075-4ab6-b06b-c0f93987bc59" />
+
 
 **Most errors are metal heard as rock.** With the best model, 28 metal frames are predicted as rock and only 11 rock frames as metal. These are the quiet, stop-start passages of metal songs, the same overlap seen in the spectrograms (`metal.00094`). Majority voting over a clip's 10 frames fixes most of them: 90.2 % per frame, 95 % per song.
 
